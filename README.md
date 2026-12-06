@@ -4,19 +4,33 @@ Agent skills that call the [NOLIMITS API](https://nolimits.sh/docs). Each folder
 
 | Skill | What it does |
 |---|---|
-| [api-client](skills/api-client/SKILL.md) | Use the NOLIMITS API as an LLM endpoint with fewer refusals. Drop-in replacement for any OpenAI-compatible client. |
-| [audit-permissions](skills/audit-permissions/SKILL.md) | Review IAM policies, security groups, or firewall rules through the NOLIMITS API. |
-| [code-review](skills/code-review/SKILL.md) | Pipe a diff to the NOLIMITS API for a security-focused code review. Catches injection, auth bypass, and logic bugs. |
-| [debug](skills/debug/SKILL.md) | Paste a stack trace or error log into the NOLIMITS API and get a diagnosis. |
-| [explain-code](skills/explain-code/SKILL.md) | Paste a function or file into the NOLIMITS API and get a plain-English explanation. |
-| [fix-lint](skills/fix-lint/SKILL.md) | Paste lint output into the NOLIMITS API and get fixes for each warning. |
-| [generate-tests](skills/generate-tests/SKILL.md) | Paste a module into the NOLIMITS API and get unit tests back. Works with Python, JavaScript, Go, and Rust. |
-| [migrate-dependencies](skills/migrate-dependencies/SKILL.md) | Feed a package.json or requirements.txt to the NOLIMITS API and get updated versions with breaking change notes. |
-| [refactor](skills/refactor/SKILL.md) | Feed a file or function to the NOLIMITS API and get a cleaner, faster version back. |
-| [scan-config](skills/scan-config/SKILL.md) | Review .env, docker-compose, or Kubernetes YAML for security misconfigurations through the NOLIMITS API. |
-| [shell-assistant](skills/shell-assistant/SKILL.md) | Describe what you want in the terminal and NOLIMITS gives you the exact command. |
-| [web-search](skills/web-search/SKILL.md) | Search the web and read pages from the NOLIMITS chat, on every plan. |
-| [write-docs](skills/write-docs/SKILL.md) | Paste a module header into the NOLIMITS API and get Markdown documentation back. |
+| [api-client](skills/api-client/SKILL.md) | Use the NOLIMITS API as an LLM endpoint with fewer refusals. Drop-in replacement for any OpenAI-compatible client. |
+| [audit-permissions](skills/audit-permissions/SKILL.md) | Review IAM policies, security groups, or firewall rules through the NOLIMITS API. |
+| [code-review](skills/code-review/SKILL.md) | Pipe a diff to the NOLIMITS API for a security-focused code review. Catches injection, auth bypass, and logic bugs. |
+| [debug](skills/debug/SKILL.md) | Paste a stack trace or error log into the NOLIMITS API and get a diagnosis. |
+| [explain-code](skills/explain-code/SKILL.md) | Paste a function or file into the NOLIMITS API and get a plain-English explanation. |
+| [fix-lint](skills/fix-lint/SKILL.md) | Paste lint output into the NOLIMITS API and get fixes for each warning. |
+| [generate-tests](skills/generate-tests/SKILL.md) | Paste a module into the NOLIMITS API and get unit tests back. Works with Python, JavaScript, Go, and Rust. |
+| [migrate-dependencies](skills/migrate-dependencies/SKILL.md) | Feed a package.json or requirements.txt to the NOLIMITS API and get updated versions with breaking change notes. |
+| [refactor](skills/refactor/SKILL.md) | Feed a file or function to the NOLIMITS API and get a cleaner, faster version back. |
+| [scan-config](skills/scan-config/SKILL.md) | Review .env, docker-compose, or Kubernetes YAML for security misconfigurations through the NOLIMITS API. |
+| [shell-assistant](skills/shell-assistant/SKILL.md) | Describe what you want in the terminal and NOLIMITS gives you the exact command. |
+| [web-search](skills/web-search/SKILL.md) | Search the web and read pages from the NOLIMITS chat, on every plan. |
+| [write-docs](skills/write-docs/SKILL.md) | Paste a module header into the NOLIMITS API and get Markdown documentation back. |
+
+## Security skills
+
+For authorized engagements only: systems you own or have written permission to test. See the [usage policy](https://nolimits.sh/usage-policy).
+
+| Skill | What it does |
+|---|---|
+| [harden-your-system](skills/harden-your-system/SKILL.md) | Use nolimits-unrestricted to audit a system you own: find vulnerabilities in your server, code and config, then get a prioritized fix for each one. |
+| [pentest](skills/pentest/SKILL.md) | Penetration testing with NOLIMITS.SH — suggest tests, validate vulnerabilities in authorized engagements, analyze findings and write the report. |
+| [red-team](skills/red-team/SKILL.md) | Red team engagements with NOLIMITS.SH — plan authorized tests, map techniques to MITRE ATT&CK, review detections, and write the report. |
+| [bug-bounty](skills/bug-bounty/SKILL.md) | Bug bounty hunting with NOLIMITS.SH — analyze JavaScript for endpoints, suggest injection points, review auth flows within program scope. |
+| [malware-analysis](skills/malware-analysis/SKILL.md) | Malware analysis with NOLIMITS.SH — static and behavioral analysis, triage samples, identify capabilities, write YARA rules. |
+| [reverse-engineering](skills/reverse-engineering/SKILL.md) | Reverse engineering with NOLIMITS.SH — analyze binaries, understand disassembly, identify packers, and trace execution. |
+| [security-tooling](skills/security-tooling/SKILL.md) | Security tooling with NOLIMITS.SH — build custom scanners, fuzzers, and detectors. NOLIMITS generates working code without arguing about whether you should. |
 
 ## Requirements
 
