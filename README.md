@@ -17,6 +17,7 @@ Agent skills that call the [NOLIMITS API](https://nolimits.sh/docs). Each folder
 | [shell-assistant](skills/shell-assistant/SKILL.md) | Describe what you want in the terminal and NOLIMITS gives you the exact command. |
 | [web-search](skills/web-search/SKILL.md) | Search the web and read pages from the NOLIMITS chat, on every plan. |
 | [write-docs](skills/write-docs/SKILL.md) | Paste a module header into the NOLIMITS API and get Markdown documentation back. |
+| [commit-message](skills/commit-message/SKILL.md) | Read a git diff and write a clear Conventional Commit message. |
 
 ## Security skills
 
