@@ -19,6 +19,7 @@ Agent skills that call the [NOLIMITS API](https://nolimits.sh/docs). Each folder
 | [write-docs](skills/write-docs/SKILL.md) | Paste a module header into the NOLIMITS API and get Markdown documentation back. |
 | [commit-message](skills/commit-message/SKILL.md) | Read a git diff and write a clear Conventional Commit message. |
 | [log-doctor](skills/log-doctor/SKILL.md) | Diagnose an application error log and suggest a fix you can verify. |
+| [sql-explain](skills/sql-explain/SKILL.md) | Explain a SQL query and suggest indexes for it. |
 
 ## Security skills
 
