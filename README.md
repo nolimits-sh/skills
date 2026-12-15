@@ -20,6 +20,7 @@ Agent skills that call the [NOLIMITS API](https://nolimits.sh/docs). Each folder
 | [commit-message](skills/commit-message/SKILL.md) | Read a git diff and write a clear Conventional Commit message. |
 | [log-doctor](skills/log-doctor/SKILL.md) | Diagnose an application error log and suggest a fix you can verify. |
 | [sql-explain](skills/sql-explain/SKILL.md) | Explain a SQL query and suggest indexes for it. |
+| [regex-builder](skills/regex-builder/SKILL.md) | Turns a plain-English description into a regular expression and checks it against matching and nonmatching examples. |
 
 ## Security skills
 
