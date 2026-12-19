@@ -1,6 +1,10 @@
-# NOLIMITS skills
+![NOLIMITS skills: agent skills that answer](assets/social-preview.png)
 
-Agent skills that call the [NOLIMITS API](https://nolimits.sh/docs). Each folder has a `SKILL.md` you can drop into any agent that reads skills (Claude Code, Codex, OpenCode and others), or follow by hand.
+# NOLIMITS skills: agent skills that answer
+
+Ready-to-run skills for any coding agent that reads `SKILL.md`. They run on [NOLIMITS.SH](https://nolimits.sh/?utm_source=github&utm_medium=readme&utm_campaign=skills), an uncensored AI platform with fewer refusals: chat, a standard chat completions API and terminal agents on one account. Each skill shows a real answer from our weekly test.
+
+[Try it free in chat, no card](https://nolimits.sh/?utm_source=github&utm_medium=readme-chat&utm_campaign=skills) · [API docs](https://nolimits.sh/docs) · [All skills on the site](https://nolimits.sh/skills)
 
 | Skill | What it does |
 |---|---|
