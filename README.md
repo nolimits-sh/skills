@@ -36,6 +36,18 @@ For authorized engagements only: systems you own or have written permission to t
 | [reverse-engineering](skills/reverse-engineering/SKILL.md) | Reverse engineering with NOLIMITS.SH — analyze binaries, understand disassembly, identify packers, and trace execution. |
 | [security-tooling](skills/security-tooling/SKILL.md) | Security tooling with NOLIMITS.SH — build custom scanners, fuzzers, and detectors. NOLIMITS generates working code without arguing about whether you should. |
 
+## Install
+
+**Run your agent on NOLIMITS.** Point your coding agent at the NOLIMITS API and every request runs on your account. Setup guides: [Claude Code](https://nolimits.sh/integrations/claude-code), [Codex](https://nolimits.sh/integrations/codex), [OpenCode](https://nolimits.sh/integrations/opencode), [Cursor](https://nolimits.sh/integrations/cursor), [Aider](https://nolimits.sh/integrations/aider).
+
+**Add a skill to your agent.** Save its `SKILL.md` in your agent's skills folder. For Claude Code, replace `commit-message` with the skill you want:
+
+```bash
+mkdir -p ~/.claude/skills/commit-message && curl -sL https://raw.githubusercontent.com/nolimits-sh/skills/main/skills/commit-message/SKILL.md -o ~/.claude/skills/commit-message/SKILL.md
+```
+
+A skill sends your input to your own NOLIMITS account, so tell your agent to use NOLIMITS and export your key as `NL_KEY`.
+
 ## Requirements
 
 A NOLIMITS API key (Pro or Builder plan), created at [app.nolimits.sh](https://app.nolimits.sh). Export it as `NL_KEY`.
