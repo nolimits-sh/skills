@@ -44,6 +44,8 @@ For authorized engagements only: systems you own or have written permission to t
 
 **Run your agent on NOLIMITS.** Point your coding agent at the NOLIMITS API and every request runs on your account. Setup guides: [Claude Code](https://nolimits.sh/integrations/claude-code), [Codex](https://nolimits.sh/integrations/codex), [OpenCode](https://nolimits.sh/integrations/opencode), [Cursor](https://nolimits.sh/integrations/cursor), [Aider](https://nolimits.sh/integrations/aider).
 
+**Or connect from your dashboard.** On Windows, the "Connect to Claude" card in API keys connects Claude Code and the Claude desktop app in under a minute, and keeps your key encrypted on your computer. On Linux it connects Claude Code. On Mac, use the [setup guide](https://nolimits.sh/integrations/claude-code).
+
 **Add a skill to your agent.** Save its `SKILL.md` in your agent's skills folder. For Claude Code, replace `commit-message` with the skill you want:
 
 ```bash
