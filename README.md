@@ -26,6 +26,7 @@ Ready-to-run skills for any coding agent that reads `SKILL.md`. They run on [NOL
 | [sql-explain](skills/sql-explain/SKILL.md) | Explain a SQL query and suggest indexes for it. |
 | [regex-builder](skills/regex-builder/SKILL.md) | Turns a plain-English description into a regular expression and checks it against matching and nonmatching examples. |
 | [ctf-helper](skills/ctf-helper/SKILL.md) | Walks through a CTF challenge step by step, names the likely category, and suggests one offline test. Runs on NOLIMITS.SH, uncensored AI with fewer refusals. Use it when the user wants NOLIMITS to do this with their own key in NL_KEY. |
+| [yara-rule-writer](skills/yara-rule-writer/SKILL.md) | Writes and explains a YARA rule from sample strings and traits for malware detection. Runs on NOLIMITS.SH, uncensored AI with fewer refusals. Use it when the user wants NOLIMITS to do this with their own key in NL_KEY. |
 
 ## Security skills
 
